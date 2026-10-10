@@ -1,0 +1,38 @@
+# C/C++ build artifacts
+*.o
+*.obj
+*.a
+*.so
+*.dll
+*.dylib
+*.exe
+*.out
+database_initializer_demo
+mysql_demo
+
+# Build directories and generated build files
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+
+# Local agent instructions
+AGENTS.md
+
+# Editor and operating-system files
+.idea/
+.vscode/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
